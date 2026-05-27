@@ -1,0 +1,16 @@
+[project]
+name='riot-stats-backend'
+version='0.1.0'
+dependencies = [
+    'fastapi',
+    'uvicorn[standard]',
+    'pydantic-settings',
+    'sqlalchemy[asyncio]',
+    'asyncpg',
+    'alembic',
+    'httpx',
+    'python-dotenv'
+]
+
+[tool.setuptools]
+packages = ["app"]
